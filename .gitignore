@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build
+client/build/
+
+# Hardhat
+smart-contracts/artifacts/
+smart-contracts/cache/
+smart-contracts/typechain-types/
+
+# Environment
+.env
+
+# Logs
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+{
+  "name": "smart-contracts",
+  "version": "1.0.0",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "ethers": "^5.7.2",
+    "hardhat": "^2.22.3"
+  }
+}
